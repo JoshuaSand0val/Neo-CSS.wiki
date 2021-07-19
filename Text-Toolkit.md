@@ -16,7 +16,7 @@ Currently there are four variables for adjusting font weight:
 - The `$weight` variable is the baseline weight.
 - The `$weight-thin` variable is for thin text.
 - The `$weight-bold` variable is for bold text. 
-- The `$weight-haevy` variable is for heavy (bolder) text.
+- The `$weight-heavy` variable is for heavy (bolder) text.
 
 ### Line-Height Variables
 Currently there are two variables for setting CSS `line-height`:
