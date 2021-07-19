@@ -1,5 +1,5 @@
 # Neo CSS GUI Toolkit
-Neo CSS comes with the `gui.scss` toolkit which contains many configurable variables that can assist in creating user-interfaces.
+Neo CSS comes with the *gui.scss* toolkit which contains many configurable variables that can assist in creating user-interfaces.
 
 ## Border Radius
 The GUI module contains four standard and configurable variables for CSS `border-radius` sizes. Here are the variable names:
@@ -21,7 +21,7 @@ The GUI module includes seven configurable variables for this:
 - The `$z-tooltip` is used for systems with cursor input. They are used for context details when hovering over much of anything.
 
 ## Box Shadows:
-The GUI module currently contains a single configurable variable for a common CSS `box-shadow` across elements. It is a [theme map](#) named `$shadow`.
+The GUI module currently contains a single configurable variable for a common CSS `box-shadow` across elements. It is a [theme map](Themed-Variable-Maps) named `$shadow`.
 
 ## Safe Areas:
 Many modern devices, smart-phones in particular, have oddly shaped displays.
