@@ -1,5 +1,5 @@
 # Neo CSS Spacing Toolkit
-Neo CSS provides the `spacing.scss` toolkit with a step system for scaling CSS properties.
+Neo CSS provides the *spacing.scss* toolkit with a step system for scaling CSS properties.
 They can be utilized either by a function, or by a mixin:
 
 - The `size($step)` function for a single CSS property.
