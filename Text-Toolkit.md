@@ -1,5 +1,5 @@
 # Neo CSS Text Toolkit
-Neo CSS contains the `text.scss` toolkit for building responsive typography.
+Neo CSS contains the *text.scss* toolkit for building responsive typography.
 
 ## Text Defaults
 The text toolkit contains many configurable variables that assist in building typography.
