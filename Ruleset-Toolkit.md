@@ -1,5 +1,5 @@
 # Neo CSS Ruleset Toolkit
-Neo CSS contains the `ruleset.scss` toolkit for streamlining defining CSS rulesets.
+Neo CSS contains the *ruleset.scss* toolkit for streamlining defining CSS rulesets.
 
 ## Declaring CSS Properties
 
