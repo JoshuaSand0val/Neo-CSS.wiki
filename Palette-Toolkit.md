@@ -6,7 +6,7 @@ Colors are not useful if you cannot access them in the first place.
 For this, the palette module includes two functions:
 
 - The `get($color)` function fetches `$color` by name, else it returns the `$color` as is.
-- The `alpha($color, $alpha)` function is a shorthand that takes a `$color` by name and applies a alpha transparency to it.
+- The `alpha($color, $alpha)` function is a shorthand that takes a `$color` by name and applies an `$alpha` transparency to it.
 
 Note: All functions and mixins in the palette module that have a color parameter automatically call `get()` for you.
 
