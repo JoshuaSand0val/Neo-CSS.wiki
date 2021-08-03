@@ -25,7 +25,7 @@ Currently there are two variables for setting CSS `line-height`:
 - The `$line-height-heading` variable is specific for headings (`h1` through `h6`).
 
 ## Typography Scaling
-The text toolkit comes with a sizing scale function, and two mixins, based upon two configurable variables: `$_baseline` and `$_ratio`.
+The text toolkit comes with a sizing scale function, and two mixins, based upon two configurable variables: `$font-size` and `$font-size-ratio`.
 
 - The `size($step)` function for a single CSS property.
 - The `size($properties, $step)` mixin for multiple properties.
