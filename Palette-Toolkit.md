@@ -1,6 +1,9 @@
 # Neo CSS Palette Toolkit
 Neo CSS comes with an easy to understand *palette.scss* toolkit to generate accessible text and icon colors from within a single configurable color `$palette` map. Optionally, a `$colors` list is also available for looping by name.
 
+The current available colors are "white", "black", "gray", "red", "orange", "yellow",
+"brown", "green", "blue", "teal", "purple", "indigo" and "pink".
+
 ## Fetching Palette Colors
 Colors are not useful if you cannot access them in the first place.  
 For this, the palette module includes two functions:
@@ -23,8 +26,8 @@ In order to comply with web accessibility standards, you will need a way to gene
 For this, the palette module includes three functions:
 
 - The `accessible($color1, $color2, $ratio)` function raises `$color1` to the desired contrast `$ratio` on `$color2`.
-- The `text()` function is a alias of `accessible()`, except the `$ratio` parameter is configured by a predefined `$text-ratio` variable matching the WCAG text contrast requirement of 4.5.
-- The `step($color, $step, $ratio)` function scales `$color` contrast by `$ratio`, `$step` number of times. The `$ratio` parameter is configurable by the predefined `$step-ratio` variable.
+- The `text()` function is a alias of `accessible()`, except the `$ratio` parameter is configured by a predefined `$contrast-text-ratio` variable matching the WCAG text contrast requirement of 4.5.
+- The `step($color, $step, $ratio)` function scales `$color` contrast by `$ratio`, `$step` number of times. The `$ratio` parameter is configurable by the predefined `$contrast-step-ratio` variable.
 
 ## Calculating Accessible Colors
 In order to create accessible colors in the first place, the palette module requires a few helper functions to assist.  
