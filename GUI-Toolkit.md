@@ -21,14 +21,14 @@ The GUI module includes seven configurable variables for this:
 - The `$z-tooltip` is used for systems with cursor input. They are used for context details when hovering over much of anything.
 
 ## Box Shadows:
-The GUI module currently contains a single configurable variable for a common CSS `box-shadow` across elements. It is a [theme map](Themed-Variable-Maps) named `$shadow`.
+The GUI module currently contains a single (deprecated) variable for a common CSS `box-shadow` across elements. It is a [theme map](Themed-Variable-Maps) named `$shadow`.
 
 ## Safe Areas:
 Many modern devices, smart-phones in particular, have oddly shaped displays.
 CSS actually has a way to optimize for these with environment variables.  
 The GUI module provides five shorthands for these:
 
-- The `$safe-top`, `$safe-right`, `$safe-bottom` and `$safe-left` variables each correspond to one edge of the viewport.
+- The `$safe-top`, `$safe-right`, `$safe-bottom` and `$safe-left` configurable variables each correspond to one edge of the viewport.
 - The `$safe` variable is a shorthand for all viewport edges in the following order: top; right; bottom; left.
 
 Note: Before using any of these safe-area variables, make sure to add the following code to your viewport `<meta>` tag in HTML: `viewport-fit=cover`.
