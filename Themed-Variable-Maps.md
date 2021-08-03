@@ -10,7 +10,7 @@ Here is its source below:
 $shadow: (
     "light": 0 2px 8px palette.alpha("black", 0.25),
     "dark": 0 2px 8px palette.get("black")
-) !default;
+);
 ```
 
 The premier way to `@include` these values in styles is with the *media.scss* module [`theme()` mixin](Media-Toolkit#color-scheme-queries).
