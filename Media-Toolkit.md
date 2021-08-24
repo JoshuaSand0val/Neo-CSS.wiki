@@ -9,13 +9,17 @@ The media module contains four configurable breakpoint variables for CSS stretch
 - `$medium` for tablet devices.
 - `$large` for desktop devices.
 
+## Viewport Media Queries
+The media module contains a single mixin to scale CSS across the viewport.
+
+- The `viewport($properties, $tiny, $small, $medium, $large)` mixin scales properties throughout the viewport.
+
 ## Accessibility Queries
 The media module contains a single mixin for accessibility.
 
 - The `reduced-motion` mixin is activated when the user has requested less motion.
 
 ## Color Scheme Queries
-The media module contains three mixins for changing content on different color schemes.
+The media module contains two mixins for changing content on different color schemes.
 
 - The `light` and `dark` mixins are activated when the user has requested a light or dark color scheme.
-- The `theme($property, $values)` sets a CSS `$property` to a [theme map's](Themed-Variable-Maps) `$values`.
