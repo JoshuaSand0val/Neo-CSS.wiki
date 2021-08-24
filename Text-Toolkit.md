@@ -8,6 +8,7 @@ The text toolkit contains many configurable variables that assist in building ty
 Currently there are two variables for controlling text font:
 
 - The `$font` variable is the baseline font for all elements.
+- The `$font-heading` variable is the global font for headings.
 - The `$font-mono` variable is the global monospace font.
 
 ### Font-Weight Variables
