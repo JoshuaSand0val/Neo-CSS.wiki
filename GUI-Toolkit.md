@@ -2,12 +2,10 @@
 Neo CSS comes with the *gui.scss* toolkit which contains many configurable variables that can assist in creating user-interfaces.
 
 ## Border Radius
-The GUI module contains four standard and configurable variables for CSS `border-radius` sizes. Here are the variable names:
+The GUI module contains four standard and configurable variables for CSS `border-radius` sizes.  
+Here are the variable names:
 
-1. `$radius-tiny`.
-2. `$radius-small`.
-3. `$radius-medium`.
-4. `$radius-large`.
+`$radius-tiny`, `$radius-small`, `$radius-medium` and `$radius-large`.
 
 ## Z-Index Positions
 In application UI design, you will need to manage views on a Z-plane.  
@@ -20,12 +18,9 @@ The GUI module includes seven configurable variables for this:
 - The `$z-popover` variable is used for pop-ups or popovers. For example: a temporary options list on top of a select menu.
 - The `$z-tooltip` is used for systems with cursor input. They are used for context details when hovering over much of anything.
 
-## Box Shadows:
-The GUI module currently contains a single (deprecated) variable for a common CSS `box-shadow` across elements. It is a [theme map](Themed-Variable-Maps) named `$shadow`.
-
-## Safe Areas:
+## Safe Areas
 Many modern devices, smart-phones in particular, have oddly shaped displays.
-CSS actually has a way to optimize for these with environment variables.  
+CSS actually has a way to optimize for these with [environment variables](https://developer.mozilla.org/en-US/docs/Web/CSS/env()).  
 The GUI module provides five shorthands for these:
 
 - The `$safe-top`, `$safe-right`, `$safe-bottom` and `$safe-left` configurable variables each correspond to one edge of the viewport.
