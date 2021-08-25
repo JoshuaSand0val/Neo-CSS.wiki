@@ -5,7 +5,7 @@ Neo CSS contains the *text.scss* toolkit for building responsive typography.
 The text toolkit contains many configurable variables that assist in building typography.
 
 ### Font-Family Variables
-Currently there are two variables for controlling text font:
+Currently there are three variables for controlling text font:
 
 - The `$font` variable is the baseline font for all elements.
 - The `$font-heading` variable is the global font for headings.
