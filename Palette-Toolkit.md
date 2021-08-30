@@ -2,7 +2,7 @@
 Neo CSS comes with an easy to understand *palette.scss* toolkit to generate accessible text and icon colors from within a single configurable color `$palette` map. Optionally, a `$colors` list is also available for looping by name.
 
 The current available colors are "white", "black", "gray", "red", "orange", "yellow",
-"brown", "green", "blue", "teal", "purple", "indigo" and "pink".
+"brown", "green", "blue", "teal", "cyan", "purple", "indigo" and "pink".
 
 ## Fetching Palette Colors
 Colors are not useful if you cannot access them in the first place.  
